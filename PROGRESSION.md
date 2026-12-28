@@ -2,7 +2,7 @@
 
 ## État au 25/11/2026
 
-**Version : 0.1.4** (25/11/2026) — **essayée contre un vrai Finale 27.4** : 22/22 tutoriels + MIDI.
+**Version : 0.1.5** (28/12/2026 ; mise à jour réparée sur certains Windows) — **essayée contre un vrai Finale 27.4** : 22/22 tutoriels + MIDI.
 
 - 0.1.1 : boîte « Enregistrer sous » moderne (id 1001). 0.1.2 : MAJ signées Ed25519.
   0.1.3 : Python embarqué 3.14.10 vérifié par SHA-256.

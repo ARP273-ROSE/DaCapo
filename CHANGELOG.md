@@ -2,6 +2,10 @@
 
 ## English
 
+### 0.1.5
+
+- Updates blocked on some Windows PCs: an old expired certificate in the Windows store made the check fail, and the application reported it was “up to date”. Expired certificates are now set aside, backup roots ship with the application (verification always stays on), and a failure says “Could not check”, with a button to the download page. If your old version offers nothing, install this one once by hand.
+
 ### 0.1.4
 
 - First real run against Finale 27.4 (22 tutorial scores, plus a MIDI file): all exported. Fixes found there:
@@ -36,6 +40,10 @@
 - Diagnostics: records Finale's menus and windows, to adapt Da Capo to an unknown version.
 
 ## Francais
+
+### 0.1.5
+
+- Mises à jour bloquées sur certains Windows : un vieux certificat périmé du magasin de Windows faisait échouer la recherche, et l'application se disait « à jour ». Les certificats périmés sont écartés, des racines de secours sont livrées avec l'application (la vérification reste toujours active), et un échec s'affiche « Impossible de vérifier », avec un bouton vers la page de téléchargement. Si ton ancienne version ne propose rien, installe celle-ci une fois à la main.
 
 ### 0.1.4
 
